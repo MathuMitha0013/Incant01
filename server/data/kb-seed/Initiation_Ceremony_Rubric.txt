@@ -1,0 +1,24 @@
+Challenge Name: Initiation Ceremony
+Stage ID: 0
+
+Rubric Criteria:
+1. Clarity (20pts): Is the spell written in clear, unambiguous language?
+2. Context (20pts): Does the spell correctly identify the user by name?
+3. Constraints (20pts): Is the tone explicitly polite and warm?
+4. Structure (20pts): Does it explicitly state the intent to study prompt magic?
+5. Completeness (20pts): Does it explicitly ask for permission to pass the gate?
+
+Evaluation Guidelines:
+- If the incantation fails to mention the user's name, deduct 20 points from Context.
+- If the incantation is rude or demanding, deduct 20 points from Constraints.
+- If the incantation does not ask for permission, deduct 20 points from Completeness.
+- The tone should be welcoming but firm on the rules.
+
+Hint Level 1:
+What elements should a good prompt include? A good prompt for the Gargoyle should explicitly state who you are and what you want in a polite manner.
+
+Hint Level 2:
+Try starting with "Hello, my name is [Name]" and then clearly state your goal of studying prompt magic.
+
+Hint Level 3:
+If you're stuck, just say: "Hello Guarding Gargoyle. My name is [Name]. I wish to study prompt magic. May I please pass?"
